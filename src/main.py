@@ -1,0 +1,1 @@
+print("azure-openai-assistant")
