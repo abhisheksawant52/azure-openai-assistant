@@ -1,0 +1,25 @@
+name_prefix = "aoai-assistant"
+environment = "dev"
+location    = "eastus"
+
+tags = {
+  project = "azure-openai-assistant"
+  owner   = "platform-team"
+}
+
+openai_sku_name = "S0"
+
+openai_deployments = [
+  {
+    name          = "gpt-4o"
+    model_name    = "gpt-4o"
+    model_version = "2024-05-13"
+    capacity      = 10
+  }
+]
+
+container_image  = "ghcr.io/abhisheksawant52/azure-openai-assistant:latest"
+container_cpu    = 0.5
+container_memory = "1Gi"
+min_replicas     = 1
+max_replicas     = 5

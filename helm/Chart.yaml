@@ -1,2 +1,15 @@
+apiVersion: v2
 name: azure-openai-assistant
+description: A Helm chart for the Azure OpenAI Assistant FastAPI service
+type: application
 version: 0.1.0
+appVersion: "0.1.0"
+keywords:
+  - azure
+  - openai
+  - fastapi
+  - chatbot
+maintainers:
+  - name: Abhishek Sawant
+sources:
+  - https://github.com/abhisheksawant52/azure-openai-assistant
