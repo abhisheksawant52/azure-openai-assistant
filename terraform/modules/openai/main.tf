@@ -20,8 +20,8 @@ resource "azurerm_cognitive_deployment" "this" {
     version = each.value.model_version
   }
 
-  sku {
-    name     = "Standard"
+  scale {
+    type     = "Standard"
     capacity = each.value.capacity
   }
 }
